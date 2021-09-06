@@ -9,6 +9,7 @@
 * **armada.nu/faq** - A searchable list of questions and answers about Armada for students.
 * **armada.nu/forstudents** - information about the fair for students
 * **armada.nu/armadacompetition** - information about Armada Competition
+* **armada.nu/banquet** - information about the banquet
 
 ## Other inactive pages:
 * **armada.nu/coffee** - The coffee campaign sign-up page (should not be in menu bar)!
